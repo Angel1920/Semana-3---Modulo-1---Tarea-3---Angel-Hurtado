@@ -1,0 +1,14 @@
+Repositorio:
+Un repositorio es un espacio digital donde se almacenan, organizan y administran los archivos de un proyecto de programación. 
+En plataformas como GitHub, los repositorios permiten guardar el código fuente, documentos y demás recursos necesarios para el desarrollo del proyecto. 
+Además, facilitan el trabajo colaborativo entre varios desarrolladores, ya que todos pueden acceder, modificar y actualizar los archivos de manera organizada.
+
+Commit:
+Es un registro que guarda los cambios realizados dentro de un proyecto.
+Cada vez que un desarrollador modifica archivos importantes, puede crear un commit acompañado de un mensaje descriptivo que explique qué se cambió o mejoró. 
+Esto permite llevar un historial detallado de todas las modificaciones realizadas en el proyecto y facilita recuperar versiones anteriores en caso de errores o problemas en el código.
+
+Push:
+El comando push se utiliza para enviar los cambios guardados en el repositorio local hacia GitHub o un repositorio remoto. 
+Gracias a esta función, los demás integrantes del equipo pueden visualizar las actualizaciones realizadas en el proyecto. 
+El push es importante porque permite mantener sincronizado el trabajo colaborativo y asegurar que todos tengan acceso a la versión más reciente del código y de los archivos del proyecto.
